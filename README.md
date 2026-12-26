@@ -1,10 +1,5 @@
 <h1 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/ankit-bhandari-35089728b/">Ankit Bhandari</a> 👋</h1>
 
-<div align="center">
-  <a href="https://github.com/HackxAnkit">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=40&duration=2000&pause=1000&color=5CFF7E&background=000A0B&width=435&lines=Software+Engineer;Cloud+%26+DevOps+Enthusiast;Full-Stack+Developer;Building+Scalable+Solutions" alt="Typing SVG" />
-  </a>
-</div>
 
 ---
 
@@ -18,13 +13,13 @@ I am a results-driven **Software Engineer** specializing in **Full-Stack Develop
 
 ---
 
-## 🛠 Technical Arsenal
+## 🛠 Technical Skills
 
 <div align="left">
   <!-- Languages -->
   <h3>Languages</h3>
-  <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/-C-000?&logo=C&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/-C-000?&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python" alt="Python" />
   <img src="https://img.shields.io/badge/-Java-E34A86?style=flat-square&logo=java&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/-Shell-black?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell" />
@@ -36,9 +31,7 @@ I am a results-driven **Software Engineer** specializing in **Full-Stack Develop
   <img src="https://img.shields.io/badge/-Microsoft%20Azure-232F7E?style=flat-square&logo=microsoft-azure&logoColor=white" alt="Azure" />
   <img src="https://img.shields.io/badge/-Google%20Cloud-black?style=flat-square&logo=google-cloud" alt="GCP" />
   <img src="https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=Kubernetes&logoColor=ffffff" alt="Kubernetes" /></a>
-  <img src="https://img.shields.io/badge/-Prometheus-000000?style=flat-square&logo=Prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/-Grafana-000000?style=flat-square&logo=Grafana&logoColor=white" alt="Grafana" />
+  <a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=Kubernetes&logoColor=ffffff" alt="Kubernetes" /></a
 
   <!-- Web & Databases -->
   <h3>Web, Databases & OS</h3>
