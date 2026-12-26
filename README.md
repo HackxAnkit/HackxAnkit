@@ -6,6 +6,8 @@ Final-year B.Tech CSE student (Class of 2027) with hands-on backend and full-sta
 distributed systems, and AI integration. Full-Stack Developer Intern at Infosys SpringBoard; nationally recognized as a Top 50 Google Student Ambassador (of
 10,000+ applicants). Fast learner, comfortable picking up new tools and applying core software engineering practices to solve real-world, open-ended problems
 under time constraints.
+<img width="1000" height="800" alt="open-terminal-id-ot-s1-2267" src="https://github.com/user-attachments/assets/d8f54a87-452e-4b34-bc6f-d58ace263ebd" />
+
 ---
 
 ## 🏅 Certifications & Achievements
@@ -27,14 +29,14 @@ under time constraints.
        width="110"
        height="110"/>
 </a>
-<a href="https://www.credly.com/badges/f8797b08-b437-4c41-8830-93e0aaae96e2/public_url" target="_blank">
+<a href="https://www.credly.com/badges/9df3c753-2b32-4183-93b9-cc714d83c902/public_url" target="_blank">
   <img src="https://images.credly.com/size/220x220/images/0bf0f2da-a699-4c82-82e2-56dcf1f2e1c7/image.png"
        alt="Google Cybersecurity Professional Certificate V2"
        width="110"
        height="110"/>
 </a>
 
-<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+<a href="https://www.credly.com/badges/f8797b08-b437-4c41-8830-93e0aaae96e2/public_url" target="_blank">
   <img src="https://images.credly.com/size/220x220/images/dd0f5b7b-6346-4e0f-b9d9-9f8c9abe914c/blob"
        alt="2026 Microsoft Student Ambassador"
        width="110"
