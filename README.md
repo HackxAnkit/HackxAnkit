@@ -9,6 +9,12 @@ under time constraints.
 ---
 
 ## 🏅 Certifications & Achievements
+<a href="[https://geministudentambassador.com/](https://geministudentambassador.com/certification-sem1/gsa26-s1-pXwJCBWDnsi7pFORIqGqYRkz4SwY8ead)" target="_blank">
+  <img src="https://geministudentambassador.com/logo-04-header.png"
+       alt="Google Student Ambassador 2026"
+       height="50"/>
+</a>
+
 <a href="https://www.credly.com/badges/b821e441-232c-4ba1-839f-b678ea5096d1/public_url" target="_blank">
   <img src="https://images.credly.com/size/680x680/images/94f4180f-4139-4529-9cd1-c5ae95b12f5f/blob"
        alt="McKinsey.org Forward Program"
@@ -34,7 +40,7 @@ under time constraints.
        width="110"
        height="110"/>
 </a>
-
+<br>
 <a href="https://www.credly.com/badges/f5698e6d-ef01-4981-8c97-8d81937bae4f/public_url" target="_blank">
   <img src="https://images.credly.com/size/220x220/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob"
        alt="AWS Cloud Quest: Cloud Practitioner - Training Badge"
