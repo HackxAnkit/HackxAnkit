@@ -1,30 +1,11 @@
 <h1 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/ankit-bhandari-35089728b/">Ankit Bhandari</a> 👋</h1>
 
-
----
-
 ## 👨‍💻 About Me
 
-I am a results-driven **Software Engineer** specializing in **Full-Stack Development, Cloud Computing, and DevOps**. With a strong focus on building scalable applications
----
-
-## ⚙️ Algorithmic Problem Solving
-
-A strong engineer requires strong fundamentals. I consistently challenge myself with complex data structures and algorithmic design to write highly optimized code. 
-
-<p align="left">
-  <a href="https://leetcode.com/u/Ankit___Bhandari"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/leetcode.svg" alt="LeetCode" style="vertical-align:top; margin:4px; width:40px;"></a>
-  <a href="https://www.hackerrank.com/profile/ankitbhandari836"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/hackerrank.svg" alt="HackerRank" style="vertical-align:top; margin:4px; width:40px;"></a>
-  <a href="https://www.codechef.com/users/ankitbhandari1"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/codechef.svg" alt="CodeChef" style="vertical-align:top; margin:4px; width:40px;"></a>
-</p>
-
-<p align="center">
-  <img src="https://assets.leetcode.com/static_assets/others/2550.gif" width="120" alt="LeetCode Badge 1">
-  <img src="https://assets.leetcode.com/static_assets/others/25100.gif" width="120" alt="LeetCode Badge 2">
-  <img src="https://assets.leetcode.com/static_assets/marketing/9.gif" width="120" alt="Sep">
-  <img src="https://assets.leetcode.com/static_assets/others/Knight.gif" width="120" alt="LeetCode Knight">
-</p>
-
+Final-year B.Tech CSE student (Class of 2027) with hands-on backend and full-stack development experience across production-style projects spanning APIs,
+distributed systems, and AI integration. Full-Stack Developer Intern at Infosys SpringBoard; nationally recognized as a Top 50 Google Student Ambassador (of
+10,000+ applicants). Fast learner, comfortable picking up new tools and applying core software engineering practices to solve real-world, open-ended problems
+under time constraints.
 ---
 
 ## 🏅 Certifications & Achievements
@@ -81,6 +62,25 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
        width="110"
        height="110"/>
 </a>
+
+## ⚙️ Algorithmic Problem Solving
+
+A strong engineer requires strong fundamentals. I consistently challenge myself with complex data structures and algorithmic design to write highly optimized code. 
+
+<p align="left">
+  <a href="https://leetcode.com/u/Ankit___Bhandari"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/leetcode.svg" alt="LeetCode" style="vertical-align:top; margin:4px; width:40px;"></a>
+  <a href="https://www.hackerrank.com/profile/ankitbhandari836"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/hackerrank.svg" alt="HackerRank" style="vertical-align:top; margin:4px; width:40px;"></a>
+  <a href="https://www.codechef.com/users/ankitbhandari1"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/codechef.svg" alt="CodeChef" style="vertical-align:top; margin:4px; width:40px;"></a>
+</p>
+
+<p align="center">
+  <img src="https://assets.leetcode.com/static_assets/others/2550.gif" width="120" alt="LeetCode Badge 1">
+  <img src="https://assets.leetcode.com/static_assets/others/25100.gif" width="120" alt="LeetCode Badge 2">
+  <img src="https://assets.leetcode.com/static_assets/marketing/9.gif" width="120" alt="Sep">
+  <img src="https://assets.leetcode.com/static_assets/others/Knight.gif" width="120" alt="LeetCode Knight">
+</p>
+
+---
 
 ## 🛠 Technical Skills
 
