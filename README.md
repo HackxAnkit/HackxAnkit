@@ -74,6 +74,15 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
 ## 🏅 Certifications & Achievements
 https://skillsprofile.skillbuilder.aws/user/ankit-bhandari/certification-badges
 
+
+<p align="left">
+  <a href="https://www.credly.com/badges/b821e441-232c-4ba1-839f-b678ea5096d1/public_url" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/b821e441-232c-4ba1-839f-b678ea5096d1/image.png"
+         alt="Credly Certification Badge"
+         width="150"/>
+  </a>
+</p>
+
 ---
 
 ## 📫 Let's Connect
