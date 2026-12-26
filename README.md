@@ -68,17 +68,56 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
 <a href="https://www.credly.com/badges/b821e441-232c-4ba1-839f-b678ea5096d1/public_url" target="_blank">
   <img src="https://images.credly.com/size/680x680/images/94f4180f-4139-4529-9cd1-c5ae95b12f5f/blob"
        alt="McKinsey.org Forward Program"
-       width="150"
-       height="150"/>
+       width="110"
+       height="110"/>
 </a>
 <a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
   <img src="https://images.credly.com/size/220x220/images/2be8da7a-1d1e-4b77-b799-d02e32157ee2/image.png"
        alt="Certified 3DEXPERIENCE 3DSwymer - Associate"
-       width="150"
-       height="150"/>
+       width="110"
+       height="110"/>
+</a>
+<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+  <img src="https://images.credly.com/size/220x220/images/0bf0f2da-a699-4c82-82e2-56dcf1f2e1c7/image.png"
+       alt="Google Cybersecurity Professional Certificate V2"
+       width="110"
+       height="110"/>
 </a>
 
----
+<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+  <img src="https://images.credly.com/size/220x220/images/dd0f5b7b-6346-4e0f-b9d9-9f8c9abe914c/blob"
+       alt="2026 Microsoft Student Ambassador"
+       width="110"
+       height="110"/>
+</a>
+
+<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+  <img src="https://images.credly.com/size/220x220/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob"
+       alt="AWS Cloud Quest: Cloud Practitioner - Training Badge"
+       width="110"
+       height="110"/>
+</a>
+
+<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+  <img src="https://images.credly.com/size/220x220/images/15fa08e6-ca73-4fa3-94ed-c36f7f157313/blob"
+       alt="AWS Cloud Quest: Generative AI Practitioner - Training Badge"
+       width="110"
+       height="110"/>
+</a>
+
+<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+  <img src="https://images.credly.com/size/220x220/images/0bbd6fa0-937a-4933-9581-d25dd860bb33/blob"
+       alt="AWS Cloud Quest: Machine Learning - Training Badge"
+       width="110"
+       height="110"/>
+</a>
+
+<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+  <img src="https://images.credly.com/size/220x220/images/320bfb8f-e722-41b9-a70a-c3fb07402981/blob"
+       alt="AWS Cloud Quest: Solutions Architect - Training Badge"
+       width="110"
+       height="110"/>
+</a>
 
 ## 📫 Let's Connect
 
