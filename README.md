@@ -1,12 +1,9 @@
 <h1 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/ankit-bhandari-35089728b/">Ankit Bhandari</a> 👋</h1>
 
 ## 👨‍💻 About Me
+Final-year B.Tech CSE student (Class of 2027) building backend APIs, distributed systems, and AI-integrated web apps. **Full-Stack Developer Intern at Infosys SpringBoard** · **Top 50 Google Student Ambassador** (of 10,000+) · **2026 Microsoft Student Ambassador** · **McKinsey.org Forward Program**. Certified in **AWS** (Cloud Practitioner, Solutions Architect, ML, GenAI) and **Google Cybersecurity V2**, with strong algorithmic fundamentals as a **LeetCode Knight**.
+<img width="900" height="400" alt="open-terminal-id-ot-s1-2267" src="https://github.com/user-attachments/assets/d8f54a87-452e-4b34-bc6f-d58ace263ebd"/>
 
-Final-year B.Tech CSE student (Class of 2027) with hands-on backend and full-stack development experience across production-style projects spanning APIs,
-distributed systems, and AI integration. Full-Stack Developer Intern at Infosys SpringBoard; nationally recognized as a Top 50 Google Student Ambassador (of
-10,000+ applicants). Fast learner, comfortable picking up new tools and applying core software engineering practices to solve real-world, open-ended problems
-under time constraints.
-<img width="1000" height="800" alt="open-terminal-id-ot-s1-2267" src="https://github.com/user-attachments/assets/d8f54a87-452e-4b34-bc6f-d58ace263ebd" />
 
 ---
 
