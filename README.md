@@ -78,6 +78,12 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
        width="150"
        height="150"/>
 </a>
+<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+  <img src="https://images.credly.com/size/220x220/images/2be8da7a-1d1e-4b77-b799-d02e32157ee2/image.png"
+       alt="Certified 3DEXPERIENCE 3DSwymer - Associate"
+       width="150"
+       height="150"/>
+</a>
 
 ---
 
