@@ -72,18 +72,7 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
 ---
 
 ## 🏅 Certifications & Achievements
-
-<div align="center">
-  <a href="https://holopin.io/@hackxankit">
-    <img src="https://holopin.me/hackxankit" alt="An image of @hackxankit's Holopin badges">
-  </a>
-</div>
-<br>
-
-<p align="center">
-  <img width="48%" alt="Certificate 1" src="https://github.com/user-attachments/assets/3a578617-aa64-48e8-a333-466eed15039b" />
-  <img width="48%" alt="Certificate 2" src="https://github.com/user-attachments/assets/b8449d00-212e-4e66-81c4-8809e6ef6529" />
-</p>
+https://skillsprofile.skillbuilder.aws/user/ankit-bhandari/certification-badges
 
 ---
 
