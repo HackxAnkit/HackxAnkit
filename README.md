@@ -5,44 +5,7 @@
 
 ## 👨‍💻 About Me
 
-I am a results-driven **Software Engineer** specializing in **Full-Stack Development, Cloud Computing, and DevOps**. With a strong focus on building scalable applications and optimizing infrastructure, I am passionate about bridging the gap between development and operations to deliver robust, high-performance solutions.
-
-* 🏗️ **Architecture & Scale:** Focused on designing resilient systems, automating deployment pipelines, and implementing cloud-native architectures.
-* 🚀 **Continuous Improvement:** Deeply committed to writing clean, maintainable code and staying at the forefront of emerging technologies in the DevOps ecosystem.
-* 🤝 **Collaborative Engineering:** I thrive in agile, multicultural environments, leveraging strong analytical skills to solve complex engineering challenges and drive team success.
-
----
-
-## 🛠 Technical Skills
-
-<div align="left">
-  <!-- Languages -->
-  <h3>Languages</h3>
-  <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/-C-000?&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python" alt="Python" />
-  <img src="https://img.shields.io/badge/-Java-E34A86?style=flat-square&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/-Shell-black?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell" />
-
-  <!-- Cloud & DevOps -->
-  <h3>Cloud & DevOps</h3>
-  <a href="https://www.terraform.io/"><img src="https://img.shields.io/badge/-Terraform-623ce4?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" /></a>
-  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" /></a>
-  <img src="https://img.shields.io/badge/-Microsoft%20Azure-232F7E?style=flat-square&logo=microsoft-azure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/-Google%20Cloud-black?style=flat-square&logo=google-cloud" alt="GCP" />
-  <img src="https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=Kubernetes&logoColor=ffffff" alt="Kubernetes" /></a
-
-  <!-- Web & Databases -->
-  <h3>Web, Databases & OS</h3>
-  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=Flask&logoColor=ffffff" alt="Flask" /></a>
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql" alt="MySQL" />
-  <img src="https://img.shields.io/badge/-Linux-informational?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/-Git-black?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</div>
-
+I am a results-driven **Software Engineer** specializing in **Full-Stack Development, Cloud Computing, and DevOps**. With a strong focus on building scalable applications
 ---
 
 ## ⚙️ Algorithmic Problem Solving
@@ -119,6 +82,37 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
        height="110"/>
 </a>
 
+## 🛠 Technical Skills
+
+<div align="left">
+  <!-- Languages -->
+  <h3>Languages</h3>
+  <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/-C-000?&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python" alt="Python" />
+  <img src="https://img.shields.io/badge/-Java-E34A86?style=flat-square&logo=java&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/-Shell-black?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell" />
+
+  <!-- Cloud & DevOps -->
+  <h3>Cloud & DevOps</h3>
+  <a href="https://www.terraform.io/"><img src="https://img.shields.io/badge/-Terraform-623ce4?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" /></a>
+  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" /></a>
+  <img src="https://img.shields.io/badge/-Microsoft%20Azure-232F7E?style=flat-square&logo=microsoft-azure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/-Google%20Cloud-black?style=flat-square&logo=google-cloud" alt="GCP" />
+  <img src="https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=Kubernetes&logoColor=ffffff" alt="Kubernetes" /></a
+
+  <!-- Web & Databases -->
+  <h3>Web, Databases & OS</h3>
+  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=Flask&logoColor=ffffff" alt="Flask" /></a>
+  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql" alt="MySQL" />
+  <img src="https://img.shields.io/badge/-Linux-informational?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/-Git-black?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</div>
+
+---
 ## 📫 Let's Connect
 
 I am always open to discussing system architecture, cloud infrastructure optimization, or exciting new engineering opportunities. 
