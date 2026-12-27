@@ -36,7 +36,7 @@ Final-year B.Tech CSE student (Class of 2027) building backend APIs, distributed
        width="110"
        height="110"/>
 </a>
-<br>
+
 <a href="https://www.credly.com/badges/f5698e6d-ef01-4981-8c97-8d81937bae4f/public_url" target="_blank">
   <img src="https://images.credly.com/size/220x220/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob"
        alt="AWS Cloud Quest: Cloud Practitioner - Training Badge"
