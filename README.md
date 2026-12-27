@@ -1,10 +1,7 @@
-<h1 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/ankit-bhandari-35089728b/">Ankit Bhandari</a> 👋</h1>
+<h1 align="center" >Hi there, I'm <a href="https://www.linkedin.com/in/ankit-bhandari-35089728b/">Ankit Bhandari</a> 👋</h1>
 
 ## 👨‍💻 About Me
 Final-year B.Tech CSE student (Class of 2027) building backend APIs, distributed systems, and AI-integrated web apps. **Full-Stack Developer Intern at Infosys SpringBoard** · **Top 50 Google Student Ambassador** (of 10,000+) · **2026 Microsoft Student Ambassador** · **McKinsey.org Forward Program**. Certified in **AWS** (Cloud Practitioner, Solutions Architect, ML, GenAI) and **Google Cybersecurity V2**, with strong algorithmic fundamentals as a **LeetCode Knight**.
-<img width="900" height="400" alt="open-terminal-id-ot-s1-2267" src="https://github.com/user-attachments/assets/d8f54a87-452e-4b34-bc6f-d58ace263ebd"/>
-
-
 ---
 
 ## 🏅 Certifications & Achievements
@@ -73,9 +70,9 @@ Final-year B.Tech CSE student (Class of 2027) building backend APIs, distributed
 A strong engineer requires strong fundamentals. I consistently challenge myself with complex data structures and algorithmic design to write highly optimized code. 
 
 <p align="left">
-  <a href="https://leetcode.com/u/Ankit___Bhandari"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/leetcode.svg" alt="LeetCode" style="vertical-align:top; margin:4px; width:40px;"></a>
-  <a href="https://www.hackerrank.com/profile/ankitbhandari836"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/hackerrank.svg" alt="HackerRank" style="vertical-align:top; margin:4px; width:40px;"></a>
-  <a href="https://www.codechef.com/users/ankitbhandari1"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/codechef.svg" alt="CodeChef" style="vertical-align:top; margin:4px; width:40px;"></a>
+  <a href="https://leetcode.com/u/Ankit___Bhandari"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/leetcode.svg" alt="LeetCode" style="vertical-align:top; margin:4px; width:100px;"></a>
+  <a href="https://www.hackerrank.com/profile/ankitbhandari836"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/hackerrank.svg" alt="HackerRank" style="vertical-align:top; margin:4px; width:100px;"></a>
+  <a href="https://www.codechef.com/users/ankitbhandari1"><img src="https://raw.githubusercontent.com/AbhishekMaira10/AbhishekMaira10/master/Resources/svg/codechef.svg" alt="CodeChef" style="vertical-align:top; margin:4px; width:100px;"></a>
 </p>
 
 <p align="center">
@@ -86,7 +83,10 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
 </p>
 
 ---
+## Recent Badges
+<img width="900" height="500" alt="open-terminal-id-ot-s1-2267" src="https://github.com/user-attachments/assets/d8f54a87-452e-4b34-bc6f-d58ace263ebd"/>
 
+---
 ## 🛠 Technical Skills
 
 <div align="left">
