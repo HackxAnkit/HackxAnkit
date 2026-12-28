@@ -17,7 +17,7 @@ Final-year B.Tech CSE student (Class of 2027) building backend APIs, distributed
        width="110"
        height="110"/>
 </a>
-<a href="YOUR_CREDLY_BADGE_PUBLIC_URL" target="_blank">
+<a href="https://www.credly.com/badges/24b75836-2fc0-461e-a919-1c8e90c01957/public_url" target="_blank">
   <img src="https://images.credly.com/size/220x220/images/2be8da7a-1d1e-4b77-b799-d02e32157ee2/image.png"
        alt="Certified 3DEXPERIENCE 3DSwymer - Associate"
        width="110"
