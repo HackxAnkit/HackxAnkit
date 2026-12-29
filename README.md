@@ -79,6 +79,9 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
   <img src="https://assets.leetcode.com/static_assets/others/50.gif" width="120" alt="LeetCode Badge 1">
   <img src="https://assets.leetcode.com/static_assets/others/100.gif" width="120" alt="LeetCode Badge 2">
   <img src="https://assets.leetcode.com/static_assets/marketing/9.gif" width="120" alt="Sep">
+  <img src="https://assets.leetcode.com/static_assets/marketing/10.gif" width="120" alt="Oct">
+  <img src="https://assets.leetcode.com/static_assets/marketing/11.gif" width="120" alt="Nov">
+  <img src="https://assets.leetcode.com/static_assets/marketing/12.gif" width="120" alt="Dec">
   <img src="https://assets.leetcode.com/static_assets/others/Knight.gif" width="120" alt="LeetCode Knight">
   <img src="https://assets.leetcode.com/static_assets/others/Introduction_to_Pandas.gif" width="120" alt="Pandas">
 </p>
