@@ -85,7 +85,7 @@ A strong engineer requires strong fundamentals. I consistently challenge myself 
 
 ---
 ## Recent Badges
-<img width="900" height="500" alt="open-terminal-id-ot-s1-2267" src="https://github.com/user-attachments/assets/d8f54a87-452e-4b34-bc6f-d58ace263ebd"/>
+<img width="600" height="500" alt="open-terminal-id-ot-s1-2267" src="https://github.com/user-attachments/assets/d8f54a87-452e-4b34-bc6f-d58ace263ebd"/>
 
 ---
 ## 🛠 Technical Skills
